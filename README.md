@@ -44,6 +44,7 @@ Hands-on deep learning with PyTorch — structured for learning from scratch.
 
 06_experiment_tracking/
   01_tensorboard.ipynb             — SummaryWriter, scalars/images/graph/hparams, compare runs
+  02_mlflow.ipynb                  — params/metrics/artifacts per run, sweep, query runs, reload best model (offline digits data)
 
 07_going_modular/
   model.py / engine.py / data_setup.py / utils.py / train.py
